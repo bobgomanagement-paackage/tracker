@@ -1,4 +1,4 @@
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -233,21 +233,6 @@
             transition: width 1s ease-in-out;
         }
 
-        .payment-notice {
-            background-color: #fff3cd;
-            border: 1px solid #ffeeba;
-            border-radius: 8px;
-            padding: 15px;
-            margin-top: 20px;
-            color: #856404;
-            animation: fadeInNotice 0.8s ease-in;
-        }
-
-        @keyframes fadeInNotice {
-            0% { opacity: 0; transform: translateY(20px); }
-            100% { opacity: 1; transform: translateY(0); }
-        }
-
         .footer {
             background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
             color: white;
@@ -295,9 +280,6 @@
             .tracking-timeline li::before {
                 left: 15px;
             }
-            .payment-notice {
-                font-size: 0.9rem;
-            }
         }
     </style>
 </head>
@@ -317,7 +299,7 @@
             <form id="trackingForm">
                 <div class="mb-4">
                     <label for="trackingNumber" class="form-label fw-semibold">Enter Your Tracking Number</label>
-                    <input type="text" class="form-control form-control-lg" id="trackingNumber" placeholder="e.g, **********" required aria-describedby="trackingHelp">
+                    <input type="text" class="form-control form-control-lg" id="trackingNumber" placeholder="e.g., ***********" required aria-describedby="trackingHelp">
                     <div id="trackingHelp" class="form-text">Provide the unique tracking code from your shipment confirmation.</div>
                 </div>
                 <button type="submit" class="btn btn-primary btn-lg w-100">Track Package</button>
@@ -332,17 +314,17 @@
             </div>
             <div id="result" class="result card mt-4" style="display: none;">
                 <div class="card-header bg-success text-white">
-                    <h4 class="mb-0">Shipment Located: In Transit</h4>
+                    <h4 class="mb-0">Shipment Located: Out for Delivery</h4>
                 </div>
                 <div class="card-body">
                     <p class="fw-semibold">Receiver: Frederick Steenkamp</p>
                     <p class="fw-semibold">Delivery Location: Limpopo, South Africa (23°36'01.7"S 28°02'31.3"E)</p>
-                    <p class="fw-semibold">Estimated Arrival: November 15, 2025 (Standard Delivery)</p>
+                    <p class="fw-semibold">Estimated Arrival: November 5, 2025</p>
                     <div class="progress-bar-container">
                         <div class="progress">
-                            <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                            <div class="progress-bar" role="progressbar" style="width: 0%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
                         </div>
-                        <small class="text-muted d-block mt-1">Progress: 60% Complete</small>
+                        <small class="text-muted d-block mt-1">Progress: 80% Complete</small>
                     </div>
                     <ul class="tracking-timeline">
                         <li data-delay="0">
@@ -354,7 +336,7 @@
                             <strong>Order Processed</strong> - October 15, 2025, 10:00 AM<br>
                             <span class="text-muted">Johannesburg, Gauteng, South Africa</span>
                         </li>
-                        <li data-delay="500">
+                        <li data-delay="300">
                             <div class="icon">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                                     <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
@@ -363,7 +345,7 @@
                             <strong>Shipped</strong> - October 16, 2025, 2:00 PM<br>
                             <span class="text-muted">Pretoria, Gauteng, South Africa</span>
                         </li>
-                        <li data-delay="1000">
+                        <li data-delay="600">
                             <div class="icon">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                                     <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
@@ -372,36 +354,36 @@
                             <strong>In Transit</strong> - October 17, 2025, 9:00 AM<br>
                             <span class="text-muted">Polokwane, Limpopo, South Africa</span>
                         </li>
+                        <li data-delay="900">
+                            <div class="icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </div>
+                            <strong>Customs Clearance</strong> - October 20, 2025<br>
+                            <span class="text-muted">Local Customs Office, Limpopo, South Africa</span>
+                        </li>
+                        <li data-delay="1200">
+                            <div class="icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </div>
+                            <strong>Out for Delivery</strong> - November 1, 2025<br>
+                            <span class="text-muted">Limpopo, South Africa</span>
+                        </li>
                         <li data-delay="1500" class="future">
                             <div class="icon">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
                                     <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
                                 </svg>
                             </div>
-                            <strong>Customs Clearance</strong> - Expected October 20, 2025<br>
-                            <span class="text-muted">Local Customs Office, Limpopo, South Africa</span>
-                        </li>
-                        <li data-delay="2000" class="future">
-                            <div class="icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
-                                </svg>
-                            </div>
-                            <strong>Out for Delivery</strong> - Expected November 1, 2025<br>
-                            <span class="text-muted">Limpopo, South Africa</span>
-                        </li>
-                        <li data-delay="2500" class="future">
-                            <div class="icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
-                                </svg>
-                            </div>
-                            <strong>Delivered</strong> - Expected November 5, 2025 (with faster delivery option)<br>
+                            <strong>Delivered</strong> - Expected November 5, 2025<br>
                             <span class="text-muted">Frederick Steenkamp, Limpopo, South Africa</span>
                         </li>
                     </ul>
-                    <div class="payment-notice">
-                        <strong>Important Notice:</strong> To proceed with customs clearance and final delivery, Frederick Steenkamp is required to pay R3000 for customs duties and processing fees. For flexibility, payment can be made by November 15, 2025, or the package may be returned to sender at the recipient's expense. Optionally, pay an additional R2000 for faster delivery, expediting arrival to November 5, 2025. Please contact Bobgo support at bobgomanagement@gmail.com to complete the payment and arrange delivery options.
+                    <div class="alert alert-success mt-4">
+                        <strong>All fees have been paid.</strong> Your package is fully cleared and out for delivery. Expect arrival on <strong>November 5, 2025</strong>.
                     </div>
                 </div>
             </div>
@@ -438,7 +420,7 @@
                     result.style.display = 'block';
                     result.classList.add('show');
                     setTimeout(() => {
-                        progressBar.style.width = '60%';
+                        progressBar.style.width = '80%';
                     }, 500);
                     const items = document.querySelectorAll('.tracking-timeline li');
                     items.forEach(item => {
@@ -454,4 +436,3 @@
     </script>
 </body>
 </html>
-```
